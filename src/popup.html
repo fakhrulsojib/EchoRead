@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reader Extension</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Reader Extension</h1>
+        </header>
+        
+        <main>
+            <div class="feature-section">
+                <button id="readPage" class="btn btn-primary">Read Current Page</button>
+                <button id="extractText" class="btn btn-secondary">Extract Text</button>
+            </div>
+            
+            <div class="settings-section">
+                <h3>Settings</h3>
+                <label>
+                    <input type="checkbox" id="autoRead"> Auto-read on page load
+                </label>
+                <label>
+                    <input type="checkbox" id="highlightText"> Highlight extracted text
+                </label>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Version 1.0.0</p>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
